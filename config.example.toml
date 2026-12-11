@@ -1,0 +1,30 @@
+# rust_zoomit 設定檔
+# 修改後，在系統匣圖示按右鍵 →「重新載入設定」即可生效。
+#
+# 快速鍵格式：修飾鍵 + 按鍵，例如 "Ctrl+Alt+Z"、"Win+Shift+F5"、"Esc"
+#   修飾鍵：Ctrl, Alt, Shift, Win
+#   按鍵：A-Z, 0-9, F1-F24, Up, Down, Left, Right, Esc, Space, Enter, Tab,
+#         PageUp, PageDown, Home, End, Insert, Delete, Plus, Minus,
+#         Num0-Num9, NumPlus, NumMinus, Pause, PrintScreen, ScrollLock, Backtick
+#   設為 "" 代表停用該快速鍵。
+
+[hotkeys]
+toggle_lens       = "Ctrl+Alt+1"     # 開關「跟著滑鼠的放大鏡」
+toggle_fullscreen = "Ctrl+Alt+2"     # 開關「全螢幕即時放大」
+zoom_in           = "Ctrl+Alt+Up"    # 放大
+zoom_out          = "Ctrl+Alt+Down"  # 縮小
+wheel_modifier    = ""               # 放大中用滾輪調倍率："" = 直接滾就好；"Ctrl" 等 = 要按住修飾鍵；"off" = 停用
+                                     # （放大期間滾輪會用來調倍率，不會捲動畫面；關閉放大後恢復正常）
+close             = "Esc"            # 關閉放大（只在放大中才生效）
+
+[zoom]
+default = 2.0     # 開啟時的倍率
+min     = 1.25
+max     = 8.0
+step    = 0.25    # 每次放大/縮小的變化量（滾輪一格也是這個量）
+smooth  = true    # 倍率變化加上平滑動畫
+
+[lens]
+size   = 360      # 放大鏡直徑（邏輯像素，會依螢幕縮放比例自動調整）
+shape  = "circle" # circle（圓形）| rect（方形）
+filter = "linear" # linear（平滑）| nearest（銳利，看像素、小字較清楚）
